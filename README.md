@@ -1,0 +1,1 @@
+# TugasKompstat1
